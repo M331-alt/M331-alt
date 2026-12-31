@@ -1,9 +1,9 @@
 <p>
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.png">
-  <source media="(max-width: 600px)" srcset="assets/hero-phone-light.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png">
-  <img src="assets/hero-light.png" width="100%" alt="Mutharasan, Senior Software Engineer in Coimbatore. I build apps that make everyday things easier.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/hero-phone-dark.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/hero-phone-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/hero-dark.png">
+  <img src="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/hero-light.png" width="100%" alt="Mutharasan, Senior Software Engineer in Coimbatore. I build apps that make everyday things easier.">
 </picture>
 </p>
 
@@ -15,8 +15,8 @@ Booking a sports court shouldn't take five phone calls. Court side is my own pro
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/court-dark.png">
-  <img src="assets/court-light.png" width="100%" alt="The Court side calendar for venues, showing one day of bookings, walk-ins and coaching across four courts.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/court-dark.png">
+  <img src="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/court-light.png" width="100%" alt="The Court side calendar for venues, showing one day of bookings, walk-ins and coaching across four courts.">
 </picture>
 </p>
 
