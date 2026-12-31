@@ -9,9 +9,18 @@
 
 I like taking something people find annoying and making it simple. I've been building software for more than 7 years, and I'm interested in **product development roles**.
 
-## What I'm building: Court side
+## Court side
 
-Booking a sports court shouldn't take five phone calls. Court side is my own product, still in progress. It lets players book in a few taps, and gives venues one place to run their day.
+**Find a court, book it, and go play.** Court side is my own product, still in progress: an app for players, and a web app for the venues they play at.
+
+### For players: a game without the phone calls
+
+- **See what's free.** Courts nearby, with the price of each hour.
+- **Book in a few taps.** Pick a time, confirm, and show the ticket on arrival.
+- **Change your plans.** Move or cancel a booking yourself.
+- **Keep playing.** Set a weekly goal, watch your hours add up and find people to play with.
+
+### For venues: the whole day on one screen
 
 <p>
 <picture>
@@ -20,30 +29,26 @@ Booking a sports court shouldn't take five phone calls. Court side is my own pro
 </picture>
 </p>
 
-**For players**
-- **No more calling around.** See which courts nearby are free, with the price of each hour.
-- **Booked in a few taps.** Pick a time, confirm, and show the ticket on arrival.
-- **Plans can change.** Move or cancel a booking without a phone call.
-
-**For venues**
-- **The whole day at a glance.** App bookings, walk-ins and coaching share one calendar.
-- **No double bookings.** Two people can't end up with the same court at the same time.
+- **Put the notebook away.** App bookings, walk-ins and coaching share one calendar.
 - **Know who still has to pay.** The desk sees what is paid and what is owed.
+- **Fill the quiet hours.** See when courts stand empty, then change the price for those hours.
 
-## Where I've worked
+### For both: a booking you can trust
 
-**Senior Software Engineer, LTIMindtree** (Feb 2024 to now)<br>
-I help build the app and infrastructure behind a platform that shows factory teams where their equipment is and which of it sits idle. The organisation has about 100 staff using it across two factories.
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/fair-phone-dark.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/fair-phone-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/fair-dark.png">
+  <img src="https://raw.githubusercontent.com/M331-alt/M331-alt/main/assets/fair-light.png" width="100%" alt="Two players try for overlapping times on one court. The first is booked from 18:00 to 20:00. The second, who wants 19:00 to 21:00, is told it is already taken.">
+</picture>
+</p>
 
-**Software Developer, Brigosha Technologies** (Nov 2022 to Oct 2023)<br>
-I helped build four workplace apps, including HR and attendance, for an organisation with 1,000 to 1,500 employees.
-
-**System Engineer, Infosys** (Feb 2019 to Oct 2022)<br>
-I automated audit reports that people used to put together by hand.
+If two people go for the same time, the first one gets it and the other is told at once. It holds even when both tap together.
 
 ## Tools I use
 
-`Java` `Spring Boot` `PostgreSQL` `AWS` `Kubernetes` `React` `Next.js` `MQTT`
+`Java` `Spring Boot` `PostgreSQL` `AWS` `Kubernetes` `React` `Next.js` `MQTT` `React Native`
 
 ## Get in touch
 
